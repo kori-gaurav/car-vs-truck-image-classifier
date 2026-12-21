@@ -1,0 +1,27 @@
+# Python environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Dataset (extract locally from archive.zip — do not commit raw images)
+data/
+archive.zip
+
+# Keep trained model & metrics tracked for ready-to-run deployment
+!models/
+!models/car_truck_model.pt
+!models/metrics.json
+
+# Streamlit local secrets / config
+.streamlit/secrets.toml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

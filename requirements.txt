@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core ML / Deep Learning
+torch==2.16.0+cpu
+torchvision==0.29.2+cpu
+scikit-learn==1.10.0
+
+# Web UI & Visualization
+streamlit==1.68.0
+plotly==7.2.0
+matplotlib==3.11.2
+
+# Data & Image Processing
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
