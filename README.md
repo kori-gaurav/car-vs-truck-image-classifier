@@ -2,6 +2,13 @@
 
 An end-to-end image classification web app trained on `c:\GAURAV INTERACT\archive.zip` (**10,168 JPEG images**, 128×128 RGB — `Car` vs `Truck`).
 
+## Live Demo
+https://car-vs-truck-image-classifier-ipdjruuvv7znkcutif3rzn.streamlit.app/
+
+## Dataset
+- Source: https://www.kaggle.com/datasets/ryanholbrook/car-or-truck
+- `dataset.csv` — filename, class, split and path for all 10,168 images
+
 ## Features
 - **Single Image Classification**: Upload an image, capture via camera, or test immediately with random validation samples. Includes probability breakdown, latency metric, confidence threshold warnings, and **Grad-CAM focus heatmaps**.
 - **Batch Classification**: Classify multiple images at once, filter predictions by class, and export results as CSV.
