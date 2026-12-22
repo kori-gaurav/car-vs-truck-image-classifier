@@ -3,7 +3,7 @@
 An end-to-end image classification web app trained on `c:\GAURAV INTERACT\archive.zip` (**10,168 JPEG images**, 128×128 RGB — `Car` vs `Truck`).
 
 ## Live Demo
-https://car-vs-truck-image-classifier-ipdjruuvv7znkcutif3rzn.streamlit.app/
+https://car-truck-kori.streamlit.app/
 
 ## Dataset
 - Source: https://www.kaggle.com/datasets/ryanholbrook/car-or-truck
